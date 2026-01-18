@@ -1,0 +1,44 @@
+Project: Kali Linux Log Analysis
+Objective: Analyze system and authentication logs to identify potential security issues and practice SOC workflows.
+
+Logs Analyzed:
+
+journalctl system logs
+
+SSH events
+
+PAM authentication logs
+
+Sudo activity logs
+
+Apache web server access logs
+
+Methodology:
+
+Collected logs using journalctl and Apache log files
+
+Filtered authentication-related events
+
+Used Bash scripts for statistics
+
+Automated parsing with Python
+
+Findings:
+
+No clear brute-force or malicious login attempts detected
+
+Most “failed” messages were kernel/service errors, not security issues
+
+Web logs showed normal local activity
+
+Sudo and PAM logs reflected normal administrative usage
+
+Tools Used:
+
+Linux terminal
+
+journalctl
+
+Bash scripting
+
+Python
